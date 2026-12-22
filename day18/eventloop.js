@@ -12,3 +12,24 @@ queueMicrotask(()=>{
         console.log("4")
     })
     console.log("2")
+
+
+
+
+
+
+
+
+
+    // event loop :- callstack 
+    //                 queue 
+
+    //                 queueMicrotask (higher priority )
+    //                 :- console.log
+    
+    //                 Promise.then
+    //                 Promise.resolve
+
+    //                 queueMicrotask (low )
+    //                 setTimeout
+    //                 setInterval

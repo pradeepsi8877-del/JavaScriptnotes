@@ -6,6 +6,7 @@
 //     return "hy"    
 //     }
 // }
+
 // console.log(person);
 // console.log(person.name);
 // console.log(person.age);
@@ -86,3 +87,44 @@ const pen ={
 // pen.id =101;
 // console.log(pen);
 
+
+let students = [
+    {
+        name: "Pradeep",
+        age: 22,
+        course: "MERN"
+    },
+    {
+        name: "Rahul",
+        age: 23,
+        course: "Java"
+    },
+    {
+        name: "Amit",
+        age: 21,
+        course: "Python"
+    }
+];
+
+console.log(students[0].name);
+console.log(students[1].course);
+console.log(students[2].age);
+
+
+// let student = {
+//     name: "Pradeep",
+//     skills: ["HTML", "CSS", "JavaScript", "React"]
+// };
+
+// console.log(student.skills[2]);
+
+// let students = [
+//     { name: "Pradeep", age: 22 },
+//     { name: "Rahul", age: 23 },
+//     { name: "Amit", age: 21 }
+// ];
+
+// students.forEach((student) => {
+//     console.log(student.name);
+//     console.log(student.age);
+// });

@@ -9,3 +9,8 @@ Host()
 function Host(){
     console.log("Hoisting is possible")
 }
+
+
+// box ->   [] -> []
+
+// the time b/w initialization and creation is known tdz

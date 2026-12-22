@@ -13,3 +13,12 @@ freeze:-
 seal:-
 destructor :- 
 object assign and create method :-
+
+
+what is object and how function work with object  with example .
+what is super and extend .
+what is constructor and destructor.
+what is the use of this keyword.
+diff b/w keys,values and entries in object .
+diff b/w seal and freeze in object.
+

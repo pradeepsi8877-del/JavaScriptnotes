@@ -39,16 +39,6 @@ function expression
 
 TDZ :- it is a time b/w initialisation and creation is known as TDZ.
 
-interview que :-
-
-define function and its types 
-explain hoisting in javascript with examples.
-what is TDZ(temporal dead zone) and in what condition it will give TDZ.
-what is Higher order function and Callback with example
-what is arrow function and IIfE function  with example
-difference b/w call apply and bind method with example .
-what is destructuring in javascript
-
 
 <!-- call, apply, bind  -->
 all three methods are used to control the value of this inside a function .
@@ -66,3 +56,13 @@ syntax:- newFunction()
 
 //destructuring:- destructuring is a javascript feature that allow us to extract the values from arrays and properties from object and store them in separate variable.
 
+interview que :-
+
+define function and its types 
+explain hoisting in javascript with examples.
+what is TDZ(temporal dead zone) and in what condition it will give TDZ.
+what is Higher order function and Callback with example
+what is closure and write  its example and use cases.
+what is arrow function and IIfE function  with example
+difference b/w call apply and bind method with example .
+what is destructuring in javascript

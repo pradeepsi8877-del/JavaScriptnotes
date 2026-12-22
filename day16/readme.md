@@ -26,7 +26,7 @@ setInterval (()=>{
 
 
 Promise:- 
-Promise is a js object . a prmise is a way to handle the asynchronous programming/operation.
+Promise is a js object . a pr0mise is a way to handle the asynchronous programming/operation.
 
 2. it represent the task either completed/fullfill/resolve or reject/failed in the future.
 3. promise help to write cleaner the readable 
@@ -39,7 +39,7 @@ phases/stages :-
 
 we have two methods in promise :-
 .then() -> when our task will be resolved .
-.catch()-> when iour task will be reject
+.catch()-> when our task will be reject
 
 syntax :-
 new Promise ((resolve, reject)=>{
@@ -67,3 +67,15 @@ Event Capturing:-Event Capturing means the event travels from the parent element
 interview que and ans :-
 what is promise and its state also what is promise.all method()
 what is call back hell problem how to reduce it.
+difference b/w event bubbling and event capturing .
+difference b/w setTimeout and setInterval.
+explain in detail event loop with example.
+how many methods to handle asynchronous method explain in detail.
+difference b/w shallow copy and deep copy with example 
+difference b/w local storage and session storage.
+json.stringfy and json.parse and preventDefault
+diff b/w synchronous and asynchronous.
+what is error handling explain with its method.
+
+
+

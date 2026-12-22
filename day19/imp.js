@@ -1,26 +1,26 @@
-// // const student ={
-// //     name:"pradeep",
-// //     marks:{
-// //         math:90,
-// //         science:85
-// //     } };
+const student ={
+    name:"pradeep",
+    marks:{
+        math:90,
+        science:85
+    } };
 
-// // const deepCopy = JSON.parse(JSON.stringify(student));
+const deepCopy = JSON.parse(JSON.stringify(student));
 
 // // //change nested object in copy
-// // deepCopy.marks.math =100;
-// // //output
-// // console.log(student.marks.math)
-// // console.log(deepCopy.marks.math)
+// deepCopy.marks.math =100;
+// // // //output
+// console.log(student.marks.math)  //90 
+// console.log(deepCopy.marks.math)  //100
 
 // // //shallow copy using spread operator 
-// // // const shallowCopy ={...student};
+const shallowCopy ={...student};
 // const copy2 = Object.assign({}, student ); // 2nd method of shallow copy
-// // // //change nested object in copy 
-// // // shallowCopy.marks.math =100;
-// // // //output 
-// // // console.log(student.marks.math)
-// // // console.log(shallowCopy.marks.math)
+// // //change nested object in copy 
+shallowCopy.marks.math =100;
+// // //output 
+console.log(student.marks.math)  //100
+console.log(shallowCopy.marks.math)  //100
 
 // // // let obj1 = {
 // // //     name: "Pradeep"
@@ -75,11 +75,11 @@
 
 
 // //function carrying
-function add(a){
-    return function (b){
-        return function (c){
-            return a+b+c;
-        }
-    }
-}
-console.log(add(10)(20)(30))
+// function add(a){
+//     return function (b){
+//         return function (c){
+//             return a+b+c;
+//         }
+//     }
+// }
+// console.log(add(10)(20)(30))

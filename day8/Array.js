@@ -22,35 +22,43 @@
 // // arr2.pop();
 // // console.log(arr2)
 
-// // let arr3 = [10,20,30];
-// // let result = arr3.shift();
-// // console.log(result); //[10]
-// // console.log(arr3) // [20,30]
+// let arr3 = [10,20,30];
+// let result = arr3.shift();
+// console.log(result); //[10]
+// console.log(arr3) // [20,30]
 
-// // let arr4 = [10,20,30];
-// // arr4.unshift(100,200);
-// // console.log(arr4) 
+// let arr4 = [10,20,30];
+// arr4.unshift(100,200);
+// console.log(arr4) 
 
 // // let arr5= ["hello", "hi","invertise"];
 // // console.log(arr5.includes("hello"));
 
-// // let arr6 = [10,20,30,40,60, 50];
-// // // console.log(arr6.slice(2))
-// // console.log(arr6.slice(2,4))
+let arr6 = [10,20,30,40,60, 50];
+// console.log(arr6.slice(2))
+console.log(arr6.slice(2,4))
 
-// // let arr7 = [10,20,30,40];
-// // arr7.splice(1,2,400,500,600)
-// // console.log(arr7)
+// start index ,end index exclude 
+// end 
+
+let arr7 = [10,20,30,40];
+arr7.splice(1,2,400,500,600)
+console.log(arr7)
+
+
+//output 10 400 500 600 40 
+
+// start index , delete count , adding element modify 
 
 // // let arr8 =[1,2,3,4,1,5];
 // // console.log(arr8.indexOf(1,2));
 
-//  let arr9= [1,2,3,4,5];
-//  arr9.forEach((value, index, array)=> {
-//     console.log(value);
-//     console.log(index);
-//      console.log(array)
-//  })
+ let arr9= [1,2,3,4,5];
+ arr9.forEach((value, index, array)=> {
+    console.log(value);
+    console.log(index);
+     console.log(array)
+ })
 
 // let arr10 = [1,2,3,4,5];
 // let result = arr10.map((num)=>{
@@ -58,16 +66,21 @@
 // })
 // console.log(result);
 
-// let arr11 = [1,2,3,4,5];
-// let res = arr10.filter((num)=>{
-//     return (num>2);
-// })
-// console.log(res);
 
-// let arr12 = [1,2,3,4,5];
-// let res1 = arr10.reduce((num,mul) =>
-//     num*mul,1)
-// console.log(res1);
+
+let arr11 = [1,2,3,4,5];
+let res = arr10.filter((num)=>{
+    return (num>2);
+})
+console.log(res);
+
+// new array 
+
+let arr12 = [1,2,3,4,5];
+let res1 = arr10.reduce((num,mul) =>
+    num*mul,1)
+
+// one value final value 
 
 // let arr13 = [1,2,3,4,5];
 // let results = arr10.some((num)=>{
@@ -93,6 +106,8 @@ let res = arr11.find((num)=>{
     return (num>2);
 })
 console.log(res);
+
+
 // spread operator :- spread operator is used to merge and copy 
 // array and string 
 let arr14 = [1,2,3,4];
@@ -125,3 +140,11 @@ function outer(){
     inner()
 }
 outer()
+
+
+
+const arr = [1,2,3,4,5];
+
+const [a,b,c,d] = arr;
+
+console.log(a)

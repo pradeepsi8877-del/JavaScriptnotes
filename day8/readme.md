@@ -49,8 +49,8 @@ interview questions of array:-
 3. slice and splice difference with example.
 4. map and forEach difference with example.
 5. map , filter and reduce difference with example.
-6.some and every difference with example.
-7. what is the use of new keyword in array with example.
+ 6.what is destructuring with example.
+7.some and every difference with example.
+8. what is the use of new keyword in array with example.
 
-test 
-function and array complete
+

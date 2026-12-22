@@ -1,5 +1,5 @@
 string :- string is a collection of character it is a primitive datatypes .
-there are the ways to define string
+there are three ways to define string
 ""(double inverted)
 ''(single inverted)
 ``(bacticks)
@@ -44,3 +44,6 @@ replaceAll()
 // console.log(Math.max(1, 5, 3, -2)); // 5 — maximum of list  
 // console.log(Math.min(1, 5, 3, -2)); // -2 — minimum of list  
 // console.log(Math.random()); // e.g. 0.3482736 — random in [0,1)
+
+
+what is string and how many ways to define also write its methods .

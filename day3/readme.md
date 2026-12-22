@@ -58,7 +58,7 @@ interview quetions first 3 days
 5.strict equality and inequality.(== and ===)
 6. ternary operator syntax.with example .
 7.type conversion and its types .
-
+8.Truthy falsy values 
 
 // console.log(2 +2 +"100")
 // console.log(2 +"100" +2)

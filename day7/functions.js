@@ -1,64 +1,64 @@
-// // decleration function 
+// decleration function 
 
-// function Dec(){
-//     console.log("Decleration function")
-// }
-// Dec()
+function Dec(){
+    console.log("Decleration function")
+}
+Dec()
 
-// function Dec(){
-//     return("Decleration function")
-// }
-// console.log(Dec())
+function Dec(){
+    return("Decleration function")
+}
+console.log(Dec())
 
-// // parameter and arguments 
+// parameter and arguments 
 
-// function sum(a,b){  // parameters 
-//     console.log(a+b)
-// }
-// sum(10,20) //arguments
+function sum(a,b){  // parameters 
+    console.log(a+b)
+}
+sum(10,20) //arguments
 
-// // function Expression 
+// function Expression 
 
-// let Exp = function(){
-//     console.log("Function Expression")
-// }
-// Exp()
+let Exp = function(){
+    console.log("Function Expression")
+}
+Exp()
 
-// // // arrow function 
-// let sum = (a,b)=>{
-//     console.log(a+b)
-// }
-// sum(10,20)
+// // arrow function 
+let sum = (a,b)=>{
+    console.log(a+b)
+}
+sum(10,20)
 
-// //IIFE
+//IIFE
 
-// (function (){
-//     console.log("IIFE function")
-// })();
+(function (){
+    console.log("IIFE function")
+})();
 
-// //HOF function
-// function HOf(fun){
-//     console.log("Hof")
-// fun()
-// }
-// function Call(){
-//     console.log("Callback")
-// }
-// HOf(Call)
+//HOF function parameter another fun
+function HOf(fun){
+    console.log("Hof")
+fun()
+}
+function Call(){   // another function pass as a argument 
+    console.log("Callback")
+}
+HOf(Call)
 
 
-// // nested function 
+// nested function 
 
-// function parent(){
-//     console.log("parent function")
+function parent(){
+    console.log("parent function")
 
-//     let child1 =()=>{
-//         console.log("nested")
-//     }
+    let child1 =()=>{
+        console.log("nested")
+    }
 
-//     child1();
-// }
-// parent()    
+    child1();
+}
+parent()    
 
 
 // call apply and bind 
